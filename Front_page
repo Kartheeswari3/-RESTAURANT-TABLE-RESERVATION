@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Welcome to Sk Restaurant</title>
+    <style type="text/css">
+        body {
+            font-family: Arial, sans-serif;
+            background-image: url("https://thumbs.dreamstime.com/b/cozy-restaurant-tables-ready-dinner-39875776.jpg");
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position: center;
+        }
+        .container {
+            width: 100%;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+        h1 {
+            text-align: center;
+            margin-bottom: 50px;
+            color: #fff;
+            font-size: 4rem;
+            text-shadow: 0px 0px 10px rgba(0,0,0,0.5);
+        }
+        button {
+            display: block;
+            margin: 0 auto;
+            padding: 15px 30px;
+            background-color: #008CBA;
+            color: #fff;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 2rem;
+            font-weight: bold;
+            box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+            text-shadow: 0px 0px 5px rgba(0,0,0,0.5);
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Welcome to SK Restaurant</h1>
+        <button>Sign-up</button><br>
+        <button>Sign-in</button>
+    </div>
+</body>
+</html>
+
